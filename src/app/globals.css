@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+:root {
+  --background: #121212;
+  --foreground: #F5EFE6;
+  
+  --color-burgundy: #4A0E10;
+  --color-burgundy-light: #5C1215;
+  --color-burgundy-dark: #3A0A0C;
+  --color-gold: #C9A24B;
+  --color-gold-muted: #B8933F;
+  --color-gold-light: #D4B366;
+  --color-cream: #F5EFE6;
+  --color-cream-dark: #E8DFD0;
+  --color-ink: #121212;
+  --color-ink-light: #1A1A1A;
+  --color-text-dark: #2C2420;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-burgundy: var(--color-burgundy);
+  --color-burgundy-light: var(--color-burgundy-light);
+  --color-burgundy-dark: var(--color-burgundy-dark);
+  --color-gold: var(--color-gold);
+  --color-gold-muted: var(--color-gold-muted);
+  --color-gold-light: var(--color-gold-light);
+  --color-cream: var(--color-cream);
+  --color-cream-dark: var(--color-cream-dark);
+  --color-ink: var(--color-ink);
+  --color-ink-light: var(--color-ink-light);
+  --color-text-dark: var(--color-text-dark);
+  
+  --font-heading: var(--font-playfair), var(--font-cormorant), var(--font-pt-serif), serif;
+  --font-body: var(--font-pt-root), var(--font-inter), sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-ink);
+    color: var(--color-cream);
+  }
+}
+
+@layer components {
+  /* Embossing effect on headings */
+  .emboss {
+    color: var(--color-gold);
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+  }
+
+  /* Decorative small text — only for non-essential info */
+  .text-decorative {
+    color: var(--color-gold);
+    opacity: 0.5;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+  }
+
+  /* Dotted line divider */
+  .dotted-divider {
+    border: none;
+    border-top: 1px dotted rgba(201, 162, 75, 0.5);
+    margin: 2rem 0;
+  }
+
+  /* Double thin line border for documents */
+  .double-border {
+    border: 1px solid rgba(201, 162, 75, 0.3);
+    outline: 1px solid rgba(201, 162, 75, 0.15);
+    outline-offset: 4px;
+  }
+
+  /* Gold outline button */
+  .gold-button {
+    border: 1px solid var(--color-gold);
+    color: var(--color-gold);
+    padding: 0.75rem 2rem;
+    min-height: 44px;
+    min-width: 44px;
+    transition: all 0.3s ease;
+    font-family: var(--font-body);
+    cursor: pointer;
+  }
+
+  .gold-button:hover {
+    background-color: var(--color-gold);
+    color: var(--color-ink);
+  }
+
+  .gold-button:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+
+  .gold-button:active {
+    opacity: 0.8;
+    transform: scale(0.98);
+  }
+
+  /* Dark card with gold border */
+  .dark-card {
+    background-color: var(--color-ink);
+    border: 1px solid rgba(201, 162, 75, 0.3);
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+  }
+
+  .dark-card:hover {
+    border-color: var(--color-gold);
+  }
+
+  /* Focus styles for interactive elements */
+  a:focus-visible,
+  button:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+
+  /* Gold quote mark */
+  .gold-quote {
+    color: var(--color-gold);
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    line-height: 1;
+  }
+}

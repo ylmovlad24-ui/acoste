@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GigaCodeAgentSettings">
+    <option name="autoApproveEdits" value="true" />
+    <option name="autoApprovedCommands">
+      <list>
+        <Execute>
+          <option name="pattern" value="npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias &quot;@/*&quot; --use-npm --no-turbopack" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="cmd /c &quot;npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \&quot;@/*\&quot; --use-npm --no-turbopack&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -ExecutionPolicy Bypass -Command &quot;npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias '@/*' --use-npm --no-turbopack&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -ExecutionPolicy Bypass -Command &quot;npx create-next-app@latest acoste-temp --typescript --tailwind --eslint --app --src-dir --import-alias '@/*' --use-npm --no-turbopack&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -ExecutionPolicy Bypass -Command &quot;Get-ChildItem -Path 'acoste-temp' -Exclude '.gigacode','.gigaide','.idea' | Move-Item -Destination '.' -Force&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -ExecutionPolicy Bypass -Command &quot;Remove-Item -Path 'acoste-temp' -Recurse -Force&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -ExecutionPolicy Bypass -Command &quot;Get-ChildItem -Path '.' -Force | Select-Object Name&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -ExecutionPolicy Bypass -Command &quot;New-Item -ItemType Directory -Path 'src/app/catalog' -Force&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -ExecutionPolicy Bypass -Command &quot;npm run build&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -ExecutionPolicy Bypass -Command &quot;npm run dev&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="npm run *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="cmd /c &quot;npm run dev&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/#expertizy&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/pocherkovedcheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/avtorovedcheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/tekhnicheskaya-ekspertiza-dokumentov&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/comptech&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/psychologia&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/avtotehnicheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/lingvisticheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/stroitelno-tehnicheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/pocherkovedcheskaya&quot; -o C:\temp\page1.html 2&gt;&amp;1" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/avtorovedcheskaya&quot; -o C:\temp\page2.html 2&gt;&amp;1" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/tekhnicheskaya-ekspertiza-dokumentov&quot; -o C:\temp\page3.html 2&gt;&amp;1" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/comptech&quot; -o C:\temp\page4.html 2&gt;&amp;1" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/psychologia&quot; -o C:\temp\page5.html 2&gt;&amp;1" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/avtotehnicheskaya&quot; -o C:\temp\page6.html 2&gt;&amp;1" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/lingvisticheskaya&quot; -o C:\temp\page7.html 2&gt;&amp;1" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L --max-time 15 &quot;http://minjust-expert22.ru/stroitelno-tehnicheskaya&quot; -o C:\temp\page8.html 2&gt;&amp;1" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/pocherkovedcheskaya' -OutFile 'C:\temp\page1.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/avtorovedcheskaya' -OutFile 'C:\temp\page2.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/tekhnicheskaya-ekspertiza-dokumentov' -OutFile 'C:\temp\page3.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/comptech' -OutFile 'C:\temp\page4.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/psychologia' -OutFile 'C:\temp\page5.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/avtotehnicheskaya' -OutFile 'C:\temp\page6.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/lingvisticheskaya' -OutFile 'C:\temp\page7.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/stroitelno-tehnicheskaya' -OutFile 'C:\temp\page8.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Get-ChildItem C:\temp\page*.html | Select-Object Name, Length&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/videoizvukozapisi' -OutFile 'C:\temp\page9.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/tovarovedcheskaya' -OutFile 'C:\temp\page10.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/trasologicheskaya' -OutFile 'C:\temp\page11.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/zemleustroitelnaya' -OutFile 'C:\temp\page12.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/avtotovarovedcheskaya' -OutFile 'C:\temp\page13.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/materialy' -OutFile 'C:\temp\page14.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/ballisicheskaya' -OutFile 'C:\temp\page15.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/buhgalterskaya' -OutFile 'C:\temp\page16.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Invoke-WebRequest -Uri 'http://minjust-expert22.ru/pozharno-tekhnicheskaya' -OutFile 'C:\temp\page17.html' -TimeoutSec 15&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Get-ChildItem C:\temp\page*.html | Select-Object Name, @{N='Size';E={[math]::Round($_.Length/1KB,1)}}&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/#expertizy&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/pocherkovedcheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/avtorovedcheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/tekhnicheskaya-ekspertiza-dokumentov&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/comptech&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/psychologia&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/avtotehnicheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/lingvisticheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/stroitelno-tehnicheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/videoizvukozapisi&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/tovarovedcheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/trasologicheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/zemleustroitelnaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/avtotovarovedcheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/materialy&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/ballisicheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/buhgalterskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s &quot;https://minjust-expert22.ru/pozharno-tekhnicheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Invoke-WebRequest -Uri &quot;https://minjust-expert22.ru/&quot; -UseBasicParsing" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/pocherkovedcheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath '%TEMP%\exp_0.html' -Encoding UTF8; Write-Host 'Done 0'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/avtorovedcheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath '%TEMP%\exp_1.html' -Encoding UTF8; Write-Host 'Done 1'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/tekhnicheskaya-ekspertiza-dokumentov' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath '%TEMP%\exp_2.html' -Encoding UTF8; Write-Host 'Done 2'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/comptech' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath '%TEMP%\exp_3.html' -Encoding UTF8; Write-Host 'Done 3'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/psychologia' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath '%TEMP%\exp_4.html' -Encoding UTF8; Write-Host 'Done 4'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/avtotehnicheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath '%TEMP%\exp_5.html' -Encoding UTF8; Write-Host 'Done 5'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/lingvisticheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath '%TEMP%\exp_6.html' -Encoding UTF8; Write-Host 'Done 6'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/stroitelno-tehnicheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath '%TEMP%\exp_7.html' -Encoding UTF8; Write-Host 'Done 7'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;$f = '$env:TEMP/exp_0.html'; Invoke-WebRequest -Uri 'https://minjust-expert22.ru/pocherkovedcheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath $f -Encoding UTF8; Write-Host 'Done 0'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;$f = '$env:TEMP/exp_1.html'; Invoke-WebRequest -Uri 'https://minjust-expert22.ru/avtorovedcheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath $f -Encoding UTF8; Write-Host 'Done 1'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;$f = '$env:TEMP/exp_2.html'; Invoke-WebRequest -Uri 'https://minjust-expert22.ru/tekhnicheskaya-ekspertiza-dokumentov' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath $f -Encoding UTF8; Write-Host 'Done 2'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;$f = '$env:TEMP/exp_3.html'; Invoke-WebRequest -Uri 'https://minjust-expert22.ru/comptech' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath $f -Encoding UTF8; Write-Host 'Done 3'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;$f = '$env:TEMP/exp_4.html'; Invoke-WebRequest -Uri 'https://minjust-expert22.ru/psychologia' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath $f -Encoding UTF8; Write-Host 'Done 4'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;$f = '$env:TEMP/exp_5.html'; Invoke-WebRequest -Uri 'https://minjust-expert22.ru/avtotehnicheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath $f -Encoding UTF8; Write-Host 'Done 5'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;$f = '$env:TEMP/exp_6.html'; Invoke-WebRequest -Uri 'https://minjust-expert22.ru/lingvisticheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath $f -Encoding UTF8; Write-Host 'Done 6'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;$f = '$env:TEMP/exp_7.html'; Invoke-WebRequest -Uri 'https://minjust-expert22.ru/stroitelno-tehnicheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath $f -Encoding UTF8; Write-Host 'Done 7'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Write-Host $env:TEMP&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/pocherkovedcheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_0.html' -Encoding UTF8; Write-Host 'Done 0'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/avtorovedcheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_1.html' -Encoding UTF8; Write-Host 'Done 1'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/tekhnicheskaya-ekspertiza-dokumentov' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_2.html' -Encoding UTF8; Write-Host 'Done 2'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/comptech' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_3.html' -Encoding UTF8; Write-Host 'Done 3'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/psychologia' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_4.html' -Encoding UTF8; Write-Host 'Done 4'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/avtotehnicheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_5.html' -Encoding UTF8; Write-Host 'Done 5'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/lingvisticheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_6.html' -Encoding UTF8; Write-Host 'Done 6'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/stroitelno-tehnicheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_7.html' -Encoding UTF8; Write-Host 'Done 7'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/videoizvukozapisi' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_8.html' -Encoding UTF8; Write-Host 'Done 8'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/tovarovedcheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_9.html' -Encoding UTF8; Write-Host 'Done 9'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/trasologicheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_10.html' -Encoding UTF8; Write-Host 'Done 10'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/zemleustroitelnaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_11.html' -Encoding UTF8; Write-Host 'Done 11'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/materialy' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_13.html' -Encoding UTF8; Write-Host 'Done 13'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/ballisicheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_14.html' -Encoding UTF8; Write-Host 'Done 14'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/buhgalterskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_15.html' -Encoding UTF8; Write-Host 'Done 15'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/pozharno-tekhnicheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_16.html' -Encoding UTF8; Write-Host 'Done 16'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -Command &quot;Invoke-WebRequest -Uri 'https://minjust-expert22.ru/avtotovarovedcheskaya' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath 'C:\Users\Vlad\AppData\Local\Temp\exp_12.html' -Encoding UTF8; Write-Host 'Done 12'&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/pocherkovedcheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/avtotehnicheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/lingvisticheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/stroitelno-tehnicheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/tovarovedcheskaya&quot; 2&gt;/dev/null" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/pocherkovedcheskaya&quot; -o /tmp/page1.html" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/avtotehnicheskaya&quot; -o /tmp/page2.html" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/lingvisticheskaya&quot; -o /tmp/page3.html" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/stroitelno-tehnicheskaya&quot; -o /tmp/page4.html" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/tovarovedcheskaya&quot; -o /tmp/page5.html" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/trasologicheskaya&quot; -o /tmp/page6.html" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/avtotovarovedcheskaya&quot; -o /tmp/page7.html" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/ballisicheskaya&quot; -o /tmp/page8.html" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/buhgalterskaya&quot; -o /tmp/page9.html" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="curl -s -L &quot;https://minjust-expert22.ru/pozharno-tekhnicheskaya&quot; -o /tmp/page10.html" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="ls *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem /tmp/page*.html" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-ChildItem C:\ -Recurse -Filter &quot;page*.html&quot; -ErrorAction SilentlyContinue" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-Content &quot;C:\tmp\page1.html&quot; -Raw" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="Get-Content &quot;C:\tmp\content1.txt&quot; -Encoding utf8" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="python -c &quot;&#10;import re&#10;import sys&#10;&#10;# Read all files and extract content&#10;for i in range(1, 11):&#10;    with open(f'C:\\tmp\\page{i}.html', 'r', encoding='utf-8') as f:&#10;        content = f.read()&#10;    &#10;    # Extract title&#10;    title_match = re.search(r'&lt;title&gt;(.*?)&lt;/title&gt;', content)&#10;    title = title_match.group(1) if title_match else 'N/A'&#10;    &#10;    # Extract the main content div&#10;    content_match = re.search(r'&lt;div field=\&quot;text\&quot; class=\&quot;t-text t-text_md \&quot;&gt;(.*?)&lt;/div&gt;\s*&lt;/div&gt;', content, re.DOTALL)&#10;    if content_match:&#10;        text = content_match.group(1)&#10;        # Remove HTML tags for clean text&#10;        text = re.sub(r'&lt;[^&gt;]+&gt;', '\n', text)&#10;        text = re.sub(r'&lt;br\s*/?&gt;', '\n', text)&#10;        text = text.strip()&#10;        print(f'=== PAGE {i}: {title} ===')&#10;        print(text[:3000])&#10;        print('\n' + '='*80 + '\n')&#10;&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="python C:\tmp\extract_content.py" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="where *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -ExecutionPolicy Bypass -File C:\tmp\extract.ps1" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="$content = Get-Content &quot;C:\tmp\page1.html&quot; -Raw -Encoding utf8" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -ExecutionPolicy Bypass -File C:\tmp\debug.ps1" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -ExecutionPolicy Bypass -File C:\tmp\debug2.ps1" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -Command &quot;Get-Content 'C:\tmp\extracted_output.txt' -Encoding UTF8&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -NoProfile -NonInteractive -Command &quot;[Console]::OutputEncoding = [System.Text.Encoding]::UTF8; $f = 'C:\tmp\extracted_output.txt'; $lines = [System.IO.File]::ReadAllLines($f, [System.Text.Encoding]::UTF8); $found = $false; foreach($l in $lines) { if($l -match '=== PAGE 10') { $found = $true }; if($found) { Write-Output $l } }&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -ExecutionPolicy Bypass -File &quot;C:\tmp\read_page10.ps1&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -ExecutionPolicy Bypass -File &quot;C:\tmp\read_page9.ps1&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="powershell -ExecutionPolicy Bypass -Command &quot;New-Item -ItemType Directory -Path 'src/app/expertise/[slug]' -Force&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="cmd /c &quot;npm run build&quot;" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="git remote *" />
+        </Execute>
+        <Execute>
+          <option name="pattern" value="git status" />
+        </Execute>
+      </list>
+    </option>
+    <option name="autoApprovedReads">
+      <list>
+        <Read>
+          <option name="pattern" value="$USER_HOME$/Downloads/Архив_диалога_дизайн_сайта_судебных_экспертиз.md" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$PROJECT_DIR$/../../../../../temp/page1.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$PROJECT_DIR$/../../../../../temp/page2.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$PROJECT_DIR$/../../../../../temp/page3.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$PROJECT_DIR$/../../../../../temp/page4.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$PROJECT_DIR$/../../../../../temp/page5.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$PROJECT_DIR$/../../../../../temp/page6.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$PROJECT_DIR$/../../../../../temp/page7.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$PROJECT_DIR$/../../../../../temp/page8.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$USER_HOME$/AppData/Local/Temp/exp_0.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$USER_HOME$/AppData/Local/Temp/exp_1.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$USER_HOME$/AppData/Local/Temp/exp_2.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$USER_HOME$/AppData/Local/Temp/exp_3.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$USER_HOME$/AppData/Local/Temp/exp_4.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$USER_HOME$/AppData/Local/Temp/exp_5.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$USER_HOME$/AppData/Local/Temp/exp_6.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$USER_HOME$/AppData/Local/Temp/exp_7.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="/tmp/page1.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="/tmp/page2.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="/tmp/page3.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="/tmp/page4.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="/tmp/page5.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$PROJECT_DIR$/../../../../../tmp/page1.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$PROJECT_DIR$/../../../../../tmp/page2.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$PROJECT_DIR$/../../../../../tmp/page3.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$PROJECT_DIR$/../../../../../tmp/page4.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$PROJECT_DIR$/../../../../../tmp/page5.html" />
+        </Read>
+        <Read>
+          <option name="pattern" value="$PROJECT_DIR$/../../../../../tmp/extracted_output.txt" />
+        </Read>
+        <Read>
+          <option name="pattern" value="/home/user/*" />
+        </Read>
+      </list>
+    </option>
+  </component>
+</project>
